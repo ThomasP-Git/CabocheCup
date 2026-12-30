@@ -11,11 +11,11 @@ Jeu de **foot avec des têtes** (« head football ») en 2D, fait avec **Unity**
 - Écran de fin, touche **R** pour rejouer.
 
 ## Commandes (joueur 1)
-| Touche | Action |
-|---|---|
-| A / D | Se déplacer |     | Q / D | Se déplacer |
-| W | Sauter |              | Z | Sauter |
-| Espace | Coup de pied |   | Espace | Coup de pied |
+| Clavier QWERTY | Clavier AZERTY | Action |
+|---|---|---|
+| A / D | Q / D | Se déplacer |
+| W | Z | Sauter |
+| Espace | Espace | Coup de pied |
 
 ## Ce que j'ai codé
 | Script | Rôle |
