@@ -13,9 +13,9 @@ Jeu de **foot avec des têtes** (« head football ») en 2D, fait avec **Unity**
 ## Commandes (joueur 1)
 | Touche | Action |
 |---|---|
-| A / D | Se déplacer |
-| W | Sauter |
-| Espace | Coup de pied |
+| A / D | Se déplacer |     | Q / D | Se déplacer |
+| W | Sauter |              | Z | Sauter |
+| Espace | Coup de pied |   | Espace | Coup de pied |
 
 ## Ce que j'ai codé
 | Script | Rôle |
