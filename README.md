@@ -2,7 +2,7 @@
 
 Jeu de **foot avec des têtes** (« head football ») en 2D, fait avec **Unity** et **C#**.
 
-👉 **Jouer en ligne :** https://thomasp-git.github.io/CabocheCup/ (jouable aussi sur téléphone)
+👉 **Jouer en ligne :** https://thomasp-git.github.io/CabocheCup/
 
 ## Le jeu
 - Match en **1 contre 1**, à deux joueurs sur le même clavier ou **contre l'ordinateur** (facile ou difficile).
